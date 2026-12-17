@@ -1,0 +1,57 @@
+body{
+    background-color: rgb(244, 246, 248);
+}
+
+.base{
+    background-color: transparent;
+    width: 500px;
+    height: 700px;
+    margin-left: 540px;
+    position:fixed;
+}
+
+.squareone{
+    background-color: rgb(255, 136, 0);
+    border-width: 30px;
+    border-color: rgb(191, 255, 0);
+    border-style: solid;
+    border-right: 0px;
+    width: 175px;
+    height: 175px;
+    position: fixed;
+    top: 65px;
+    }
+
+.squaretwo{
+    background-color: rgb(231, 59, 1);
+    border-width: 35px;
+    border-color: rgb(132, 199, 247);
+    border-style: solid;
+    width: 225px;
+    height: 225px;
+    position: fixed;
+    top: 10px;
+    left: 718px;
+    }
+
+.squarethree{
+    background-color: rgb(231, 224, 5);
+    border-width: 50px;
+    border-color: rgb(199, 143, 242);
+    border-style: solid;
+    border-top: 0px;
+    width: 225px;
+    height: 350px;
+    position: fixed;
+    top: 269px;
+    left:640px;
+    }
+
+    .Rectangle{
+        background-color: rgb(25, 49, 0);
+        width: 500px;
+        height: 80px;
+        position: fixed;
+        bottom: 20px;
+        left: 548px;
+    }

@@ -1,0 +1,50 @@
+/* recreation grid 10*/
+body{ 
+    background-color: rgb(251, 252, 253);
+}
+
+.main{
+    background-color: rgb(230, 226, 212);
+    width: 500px;
+    height: 500px;
+    position: fixed;
+    top: 150px;
+    left: 505px; 
+}
+
+.yeller{
+    background-color: rgb(253, 165, 0);
+    width: 375px;
+    height: 375px;
+    position: fixed;
+    top:150px;
+    left: 505px; 
+    
+}
+
+.pale{
+    background-color: rgb(246, 218, 128);
+    width: 325px;
+    height: 325px;
+    position: fixed;
+    top: 150px;
+    left: 505px;
+}
+
+.pink{
+     background-color: rgb(250, 152, 100);
+    width: 275px;
+    height: 275px;
+    position: fixed;
+    top: 150px;
+    left: 505px;
+}
+
+.orange{
+     background-color: rgb(241, 91, 10);
+    width: 190px;
+    height: 190px;
+    position: fixed;
+    top: 150px;
+    left: 505px;
+}
